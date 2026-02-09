@@ -1,0 +1,49 @@
+
+body {
+    background-color: #E1DBEB;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: #E1DBEB;
+    width: 300px;
+    padding: 30px 40px;
+    border: 2px solid #000;
+    border-radius: 6px;
+}
+
+.icon {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.card h2 {
+    margin-bottom: 15px;
+}
+
+.card p {
+    font-size: 25px;
+    margin-bottom: 25px;
+    text-align: center;
+    text-align:justify;
+    line-height: 1.6;
+}
+
+.card button {
+    background-color: #000;
+    color: #fff;
+    border: none;
+    padding: 20px 0;
+    width: 100%;
+    border-radius: 25px;
+    font-size: 14px;
+}
